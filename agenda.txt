@@ -1,0 +1,7 @@
+6.	Adatbázis programozás JPA alapokon
+	- java8 date support OK
+	- lifecycle OK
+	
+	- fetch type -> query!!!
+	
+7.	Adatbázis programozás Spring Data segítségével (Vendégeloadó: Veres Péter)
